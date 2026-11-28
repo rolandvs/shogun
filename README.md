@@ -178,4 +178,4 @@ Copyright (c)2026 by Roland van Straten.
 
 License is [MIT](LICENSE).
 
-Part of the software has been coengineerd by Claude AI.
+Part of the software has been coengineered by Claude AI.
